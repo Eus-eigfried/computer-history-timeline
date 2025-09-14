@@ -9,7 +9,6 @@ function App() {
   const [openIndex, setOpenIndex] = useState(null);
 
   useEffect(() => {
-    // Back to top button
     const backToTop = backToTopRef.current;
     const handleScroll = () => {
       if (backToTop) {
@@ -24,7 +23,7 @@ function App() {
   }, []);
 
   const handleToggle = (index) => {
-    setOpenIndex(openIndex === index ? null : index); // only one open
+    setOpenIndex(openIndex === index ? null : index);
   };
 
   return (
@@ -34,7 +33,7 @@ function App() {
           <h1>Interactive Timeline in Computer History</h1>
           <div className="logo-container">
             <img
-              src="/images/logo.jpg"
+              src="./images/logo.jpg"
               alt="Computer History Logo"
               className="logo"
             />
